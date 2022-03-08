@@ -1,5 +1,3 @@
-# Proposal to change the voting methodology of Wonderland DAO
-
 ## Project Summary: 
 1.	Explain the current governance framework of Wonderland DAO.
 2.	Discuss some of the issues with the most common DAO governance frameworks.
